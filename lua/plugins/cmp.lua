@@ -127,13 +127,6 @@ return {
       },
     }
 
-    cmp.setup.filetype({ "sql" }, {
-      sources = {
-        { name = "vim-dadbod-completion" },
-        { name = "buffer" },
-      },
-    })
-
     local ls = require "luasnip"
 
     ls.config.set_config {
